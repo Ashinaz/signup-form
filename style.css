@@ -15,6 +15,7 @@
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  display: flex;
 }
 
 img, picture, video, canvas, svg {
@@ -39,4 +40,17 @@ h1, h2, h3, h4, h5, h6 {
 
 #root, #__next {
   isolation: isolate;
+}
+
+.image-container{
+  background-image: url(/media/ninocare-books-1655783_1920.jpg);
+  width: 40vw;
+  height: 100vh;
+}
+
+.content-container{
+  width: 60vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
