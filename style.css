@@ -53,6 +53,7 @@ h1, h2, h3, h4, h5, h6 {
   background-image: url(/media/ninocare-books-1655783_1920.jpg);
   width: 40vw;
   height: 100vh;
+  position: relative;
 }
 
 .content-container{
