@@ -44,6 +44,11 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
+:root{
+  font-family: "Inter", sans-serif;
+
+}
+
 .image-container{
   background-image: url(/media/ninocare-books-1655783_1920.jpg);
   width: 40vw;
