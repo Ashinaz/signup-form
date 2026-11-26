@@ -105,3 +105,16 @@ fieldset{
   padding: 20px 0 30px 50px;
   box-shadow: 5px 5px 15px 6px rgba(0, 0, 0, 0.1);
 }
+
+.form-row{
+  display: flex;
+}
+
+.form-row > div{
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin: 20px 60px 20px 0px;
+  font-size: 1.4rem;
+  font-weight: 450;
+}
