@@ -121,7 +121,27 @@ fieldset{
   font-weight: 450;
 }
 
-.form-row > div > input{
+.form-row > div > input[type="text"]:user-invalid,
+  input[type="email"]:user-invalid,
+  input[type="tel"]:user-invalid,
+  input[type="password"]:user-invalid{
+  border: 3px  solid var(--invalid-color);
+  box-shadow: none;
+}
+
+.form-row > div > input[type="text"]:focus,
+  input[type="email"]:focus,
+  input[type="tel"]:focus,
+  input[type="password"]:focus{
+  outline:none;
+  border: 3px solid var(--blue);
+  box-shadow: 5px 5px 15px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-row > div > input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"]{
   border-radius: 4px;
   border-color: rgb(224, 224, 224);
 }
