@@ -46,7 +46,9 @@ h1, h2, h3, h4, h5, h6 {
 
 :root{
   font-family: "Inter", sans-serif;
-
+  --invalid-color: #FF474D;
+  --blue: #90D5FF;
+  --brown: #C4A484
 }
 
 .image-container{
